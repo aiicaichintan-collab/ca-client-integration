@@ -1,0 +1,6 @@
+{
+  "name": "CA’s Client Integration Task Manager",
+  "description": "Comprehensive client integration, compliance workflow, task management, document repository, and billing system for Chartered Accountant firms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
